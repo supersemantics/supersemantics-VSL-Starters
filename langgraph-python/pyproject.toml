@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vsl-starter-langgraph-refund-agent"
-version = "0.1.0"
+version = "0.1.1"
 description = "Starter: a refund agent on LangGraph with VSL gates in front of every action."
 requires-python = ">=3.10"
 license = "MIT"
 dependencies = [
     # From PyPI. vsl-core is published as super-semantics-vsl (imported as vsl_core).
-    "super-semantics-vsl>=0.4,<0.5",
+    "super-semantics-vsl>=0.4,<0.6",
     "vsl-langgraph>=0.2,<0.3",
     "langgraph>=0.2,<2",
 ]
