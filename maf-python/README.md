@@ -97,5 +97,5 @@ a scope check on the request). To use real services, replace the stand-ins in `p
 
 ## Notes
 
-- The VSL packages come from PyPI: vsl-core as `super-semantics-vsl` (0.4.x, imported as
+- The VSL packages come from PyPI: vsl-core as `super-semantics-vsl` (0.4.x or 0.5.x, imported as
   `vsl_core`) and `vsl-maf` (0.3.x).

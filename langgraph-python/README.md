@@ -93,7 +93,7 @@ in `providers.py` (for example `smtp = smtplib.SMTP("mail.example.com")`). The g
 
 ## Notes
 
-- The VSL packages come from PyPI: vsl-core as `super-semantics-vsl` (0.4.x, imported as
+- The VSL packages come from PyPI: vsl-core as `super-semantics-vsl` (0.4.x or 0.5.x, imported as
   `vsl_core`) and `vsl-langgraph` (0.2.x).
 - vsl-langgraph's compiled gates report their identity as `vsl-langgraph`; this starter records its
   own decisions under `refund-agent` in the ledger.
