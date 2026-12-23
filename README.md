@@ -52,4 +52,4 @@ More on the method: vsl-core's
 
 ## License
 
-MIT.
+Apache License 2.0. See [LICENSE](LICENSE).

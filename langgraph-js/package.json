@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Starter: a refund agent on LangGraph.js with VSL gates in front of every action.",
   "private": true,
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=22.18"
