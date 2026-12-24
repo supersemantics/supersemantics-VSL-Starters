@@ -90,8 +90,8 @@ stand-ins in `providers.ts` (for example a nodemailer transport). The gates don'
 
 ## Notes
 
-- `package.json` installs the VSL packages from npm: `@supersemantics/vsl-core` `^0.3.0` and
-  `@supersemantics/vsl-langgraph` `^0.2.0`. Both are published from GitHub Actions with provenance
+- `package.json` installs the VSL packages from npm: `@supersemantics/vsl-core` `^0.4.0` and
+  `@supersemantics/vsl-langgraph` `^0.3.0`. Both are published from GitHub Actions with provenance
   (`npm audit signatures` checks it). The adapter depends on the same vsl-core range, so npm installs
   one copy: the adapter recognises a denial with `instanceof`, which needs the same copy on both
   sides.

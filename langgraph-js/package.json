@@ -1,6 +1,6 @@
 {
   "name": "vsl-starter-langgraph-refund-agent",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Starter: a refund agent on LangGraph.js with VSL gates in front of every action.",
   "private": true,
   "license": "Apache-2.0",
@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@langchain/langgraph": "^1.0.0",
-    "@supersemantics/vsl-core": "^0.3.0",
-    "@supersemantics/vsl-langgraph": "^0.2.0"
+    "@supersemantics/vsl-core": "^0.4.0",
+    "@supersemantics/vsl-langgraph": "^0.3.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
